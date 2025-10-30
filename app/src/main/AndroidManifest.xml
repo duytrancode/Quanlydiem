@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_login"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QLDIEM">
+        
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:parentActivityName=".activities.LoginActivity" />
+
+        <activity
+            android:name=".activities.MainActivity"
+            android:label="@string/app_name" />
+
+        <activity
+            android:name=".activities.SinhVienActivity"
+            android:parentActivityName=".activities.MainActivity" />
+        
+        <activity
+            android:name=".activities.ClassSelectionActivity"
+            android:parentActivityName=".activities.MainActivity"
+            android:label="Chọn lớp" />
+        
+        <activity
+            android:name=".activities.StudentListActivity"
+            android:parentActivityName=".activities.ClassSelectionActivity"
+            android:label="Danh sách sinh viên" />
+        
+        <activity
+            android:name=".activities.AddEditSinhVienActivity"
+            android:parentActivityName=".activities.SinhVienActivity" />
+            
+        <activity
+            android:name=".activities.LopActivity"
+            android:parentActivityName=".activities.MainActivity" />
+            
+        <activity
+            android:name=".activities.ChuyenNganhActivity"
+            android:parentActivityName=".activities.MainActivity" />
+            
+        <activity
+            android:name=".activities.MonHocActivity"
+            android:parentActivityName=".activities.MainActivity" />
+            
+        <activity
+            android:name=".activities.DiemActivity"
+            android:parentActivityName=".activities.MainActivity" />
+            
+        <activity
+            android:name=".activities.GradeManagementActivity"
+            android:parentActivityName=".activities.MainActivity"
+            android:label="Quản lý điểm" />
+            
+        <activity
+            android:name=".activities.StudentGradeListActivity"
+            android:parentActivityName=".activities.GradeManagementActivity"
+            android:label="Danh sách sinh viên" />
+            
+        <activity
+            android:name=".activities.StudentGradeDetailActivity"
+            android:parentActivityName=".activities.StudentGradeListActivity"
+            android:label="Chi tiết điểm" />
+            
+        <activity
+            android:name=".activities.DiemDanhActivity"
+            android:parentActivityName=".activities.MainActivity"
+            android:label="Điểm danh sinh viên" />
+            
+        <activity
+            android:name=".activities.EventActivity"
+            android:parentActivityName=".activities.MainActivity" />
+            
+        <activity
+            android:name=".activities.TaiKhoanActivity"
+            android:parentActivityName=".activities.MainActivity" />
+            
+        <activity
+            android:name=".activities.ProfileActivity"
+            android:parentActivityName=".activities.MainActivity"
+            android:label="Thông tin cá nhân" />
+            
+        <activity
+            android:name=".activities.StudentCourseListActivity"
+            android:parentActivityName=".activities.MainActivity"
+            android:label="Danh sách môn học" />
+            
+        <activity
+            android:name=".activities.LopMonHocActivity"
+            android:parentActivityName=".activities.LopActivity"
+            android:label="Quản lý môn học lớp" />
+    </application>
+
+</manifest>

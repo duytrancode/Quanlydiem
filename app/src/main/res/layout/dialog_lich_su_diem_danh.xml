@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Xem lịch sử điểm danh"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Chọn lớp -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chọn lớp:"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerLopLichSu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Chọn ngày -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chọn ngày:"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/tvNgayLichSu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ngày: 2024-10-28"
+            android:textSize="14sp"
+            android:padding="8dp"
+            android:background="#F5F5F5"/>
+
+        <Button
+            android:id="@+id/btnChonNgayLichSu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📅 Chọn ngày"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+    <!-- Nút xem -->
+    <Button
+        android:id="@+id/btnXemLichSu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔍 Xem lịch sử"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Kết quả -->
+    <TextView
+        android:id="@+id/tvKetQuaLichSu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chưa có dữ liệu"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:padding="12dp"
+        android:background="#FFF9C4"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone"/>
+
+    <!-- RecyclerView hiển thị kết quả -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLichSuDiemDanh"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

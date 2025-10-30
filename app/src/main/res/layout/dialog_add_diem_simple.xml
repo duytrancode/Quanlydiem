@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Môn học"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerMonHoc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Học kỳ"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerHocKy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Năm học"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtNamHoc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:hint="2024"
+            android:inputType="number" />
+
+        <!-- Thông tin điểm danh -->
+        <LinearLayout
+            android:id="@+id/layoutDiemDanhInfoEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E8F5E9"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+            
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📊 Thông tin điểm danh"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"
+                android:textSize="14sp"/>
+                
+            <TextView
+                android:id="@+id/tvDiemDanhInfoEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chưa có dữ liệu"
+                android:textSize="12sp"
+                android:textColor="#555555"
+                android:layout_marginTop="4dp"/>
+                
+            <TextView
+                android:id="@+id/tvDiemChuyenCanAutoEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="→ Điểm chuyên cần tự động: 0"
+                android:textSize="12sp"
+                android:textColor="#1976D2"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Điểm chuyên cần (Tự động)"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtDiemChuyenCan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:hint="Tự động tính theo điểm danh"
+            android:enabled="false"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Điểm giữa kỳ"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtDiemGiuaKy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:hint="0.0 - 10.0"
+            android:inputType="numberDecimal" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Điểm cuối kỳ"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtDiemCuoiKy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:hint="0.0 - 10.0"
+            android:inputType="numberDecimal" />
+
+    </LinearLayout>
+</ScrollView>

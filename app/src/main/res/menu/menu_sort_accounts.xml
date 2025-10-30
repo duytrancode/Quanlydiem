@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    
+    <item
+        android:id="@+id/action_sort"
+        android:title="Sắp xếp"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        app:showAsAction="ifRoom"
+        android:enabled="true">
+        <menu>
+            <item
+                android:id="@+id/sort_by_role"
+                android:title="Theo vai trò" />
+            <item
+                android:id="@+id/sort_by_username"
+                android:title="Theo tên đăng nhập" />
+        </menu>
+    </item>
+</menu>
